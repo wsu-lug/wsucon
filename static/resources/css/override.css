@@ -33,5 +33,11 @@ a.navbar-brand {
 }
 
 div {
-  font-size: 16px;
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  div {
+    font-size: 16px;
+  }
 }
