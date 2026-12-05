@@ -26,14 +26,8 @@ a.navbar-brand {
   width: 100%;
   border: 1px solid black;
 }
-
-.schedule-table td {
-  width: 50%;
-  border: 1px solid black;
-  padding: 5px;
-}
-.schedule-table th {
-  width: 50%;
+.schedule-table th, .schedule-table td {
+  width: inherit;
   border: 1px solid black;
   padding: 5px;
 }
